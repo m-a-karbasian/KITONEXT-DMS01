@@ -1,0 +1,17 @@
+fold,driver_id,role
+1,001,test
+1,002,development
+1,005,development
+1,006,development
+2,001,development
+2,002,test
+2,005,development
+2,006,development
+3,001,development
+3,002,development
+3,005,test
+3,006,development
+4,001,development
+4,002,development
+4,005,development
+4,006,test

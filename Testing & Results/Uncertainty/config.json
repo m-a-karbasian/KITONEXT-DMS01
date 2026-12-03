@@ -1,0 +1,16 @@
+{
+  "cutoffs": [
+    1.0,
+    0.7,
+    0.6,
+    0.5,
+    0.4,
+    0.3
+  ],
+  "arms": {
+    "fixed": "fixed_predictions.csv",
+    "adaptive_on": "forced_on_predictions.csv"
+  },
+  "rule": "keep frames with uncertainty < cut-off (all frames at 1.0)",
+  "note": "Equal-driver means; cut-offs fixed before analysis."
+}

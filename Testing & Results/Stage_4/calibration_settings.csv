@@ -1,0 +1,5 @@
+fold,held_out,model,threshold,initial_reference,slope,recall_constraint_met
+1,001,forest,0.65,0.27168570584663954,2.0,False
+2,002,forest,0.6,0.28217236122613965,2.0,False
+3,005,forest,0.5,0.2733833360520824,2.0,True
+4,006,logistic,0.55,0.27645923326498295,2.0,True

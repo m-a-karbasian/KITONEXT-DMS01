@@ -1,0 +1,26 @@
+{
+  "rows": 65929,
+  "drivers": [
+    "001",
+    "002",
+    "005",
+    "006"
+  ],
+  "sequences": 27,
+  "labels": {
+    "0": 29906,
+    "1": 36023
+  },
+  "internal_missing_frames": 592,
+  "gap_events": 65,
+  "model_input_columns": [
+    "ear",
+    "ear_delta",
+    "ear_mean_5",
+    "ear_mean_15"
+  ],
+  "join_key": "row_id",
+  "windows": "Current and preceding consecutive frames. Short windows at start and after gaps.",
+  "ear_delta": "Blank when the immediately preceding frame is unavailable.",
+  "folds": "Use development drivers for fitting and tuning. Hold out the test driver."
+}

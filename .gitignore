@@ -1,0 +1,12 @@
+.python311/
+.python-stage-*/
+__pycache__/
+*.pyc
+.venv/
+.env
+Administration/
+References/
+New Text Document.txt
+Datasets/eye_features.csv
+Datasets/prepared/features.csv
+Datasets/prepared/frame_index.csv

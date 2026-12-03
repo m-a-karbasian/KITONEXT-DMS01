@@ -1,0 +1,26 @@
+{
+  "rule": "adopt v2 iff dev mean macro F1 higher AND dev mean FPR not higher AND dev cold-start 2 s detections not fewer",
+  "dev_macro_f1": {
+    "v1": 0.556549812324526,
+    "v2": 0.6166607983849163
+  },
+  "dev_fpr": {
+    "v1": 0.30966843330838273,
+    "v2": 0.4047228112809605
+  },
+  "dev_recall": {
+    "v1": 0.47721855092733606,
+    "v2": 0.6645850413470029
+  },
+  "dev_auroc": {
+    "v1": 0.6180191855486531,
+    "v2": 0.659320758062253
+  },
+  "dev_cold_start_2s": {
+    "v1": 106,
+    "v2": 105,
+    "runs": 132
+  },
+  "adopt": false,
+  "decided_before_heldout": true
+}

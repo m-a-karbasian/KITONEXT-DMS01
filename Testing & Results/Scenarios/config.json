@@ -1,0 +1,35 @@
+{
+  "seed": 2026,
+  "noise_sd": [
+    0.01,
+    0.02,
+    0.04
+  ],
+  "drop_share": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "drift": [
+    -0.15,
+    0.15
+  ],
+  "combined": {
+    "drift": -0.1,
+    "noise": 0.02,
+    "drop": 0.1
+  },
+  "min_run": 30,
+  "cold_start_tail_frames": 1800,
+  "arms": {
+    "fixed": [
+      0.0,
+      0.0
+    ],
+    "adaptive_on": [
+      0.05,
+      0.005
+    ]
+  },
+  "note": "Selected setting is OFF in every fold, so it equals the fixed arm."
+}

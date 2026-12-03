@@ -1,0 +1,27 @@
+{
+  "seed": 2026,
+  "arms": {
+    "fixed": [
+      0.0,
+      0.0,
+      true
+    ],
+    "gated_0.05": [
+      0.05,
+      0.005,
+      true
+    ],
+    "ungated_0.05": [
+      0.05,
+      0.005,
+      false
+    ]
+  },
+  "fractions": [
+    1.0,
+    0.5,
+    0.25
+  ],
+  "d05_d06": "pairs {A,B}; models trained on the other two drivers; A1 = first half of A's recordings, A2 = second half; calibrator persists across the whole stream; history resets at recording boundaries",
+  "d09": "one contiguous block per development recording at a seeded random offset (label-blind), minimum 60 frames; thresholds and reference re-tuned on the reduced data; 100% run reproduces Final"
+}
