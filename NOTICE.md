@@ -1,10 +1,8 @@
 # Licensing scope and third-party notices
 
-**Status of this branch:** proposed licensing policy for review by the project rights holders. The proposal is not intended as a grant of rights before approval and adoption on the default branch.
-
 ## Software
 
-On adoption, the MIT License in [LICENSE](LICENSE) applies only to original software source code and scripts authored by Team Kinetiq for this project (principally in `Development/`), to the extent the team holds the rights necessary to grant that license. Existing third-party notices and license terms remain in effect.
+The MIT License in [LICENSE](LICENSE) applies only to original software source code and scripts authored by Team Kinetiq for this project (principally in `Development/`), to the extent the team holds the rights necessary to grant that license. Existing third-party notices and license terms remain in effect.
 
 Team Kinetiq: Mohammad Amin Karbasian, Parham Nadimi, Shayan Arab.
 
