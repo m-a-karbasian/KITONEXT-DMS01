@@ -98,3 +98,11 @@ The bundled Python has no Tk, so there the prototype exports files. Any Python 3
 | `Testing & Results/Stage_1` … `Warmup_Confirmation` | Results of the earlier experiments cited in the report |
 
 Data rules: file names, driver IDs and scenario names never enter the model. They are used only to rebuild frame order, split folds and score the predictions. Splits are driver-disjoint, windows are causal, and temporal state resets at recording starts and gaps.
+
+## License
+
+The MIT License applies only to original software source code and scripts authored by Team Kinetiq for this project, to the extent the team holds the rights necessary to grant that license.
+
+See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for licensing terms, scope, exclusions, and third-party notices. Datasets, trained models, technical reports, presentations, figures, project documentation and experimental artifacts are excluded from the MIT License unless explicitly licensed otherwise. Existing third-party license terms remain in effect.
+
+Kinetiq is a research prototype and is not a certified automotive safety system.
